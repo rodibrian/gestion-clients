@@ -1,0 +1,137 @@
+# depslib dependency file v1.0
+1591599550 source:c:\users\hp\desktop\projet\code projet\langage c\client\client\liste.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591593666 c:\users\hp\desktop\projet\code projet\langage c\client\client\liste.h
+
+1591595147 source:c:\users\hp\desktop\projet\code projet\langage c\client\client\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591597745 source:c:\users\hp\desktop\projet\code projet\langage c\client\client\ajoutclient.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591597372 source:c:\users\hp\desktop\projet\code projet\langage c\client\client\supprimerclient.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591440212 source:c:\users\hp\desktop\projet\code projet\langage c\client\client\misajourliste.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591554528 source:c:\users\hp\desktop\projet\code projet\langage c\client\client\rechercheclient.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591589287 source:c:\users\hp\desktop\projet\code projet\langage c\client\client\affichageliste.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591439666 source:c:\users\hp\desktop\projet\code projet\langage c\client\client\trierparpriorite.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591599929 source:c:\users\hp\desktop\projet\code projet\langage c\client\client\listetransactionclients.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591598699 source:c:\users\hp\desktop\projet\code projet\langage c\client\client\transaction.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591593782 source:c:\users\hp\desktop\projet\code projet\langage c\client\client\servirclient.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1592822797 source:c:\users\hp\desktop\projet l2\code projet\langage c\client\client\affichageliste.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1592822869 c:\users\hp\desktop\projet l2\code projet\langage c\client\client\liste.h
+
+1592822107 source:c:\users\hp\desktop\projet l2\code projet\langage c\client\client\ajoutclient.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1592823376 source:c:\users\hp\desktop\projet l2\code projet\langage c\client\client\liste.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591599929 source:c:\users\hp\desktop\projet l2\code projet\langage c\client\client\listetransactionclients.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591595147 source:c:\users\hp\desktop\projet l2\code projet\langage c\client\client\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591440212 source:c:\users\hp\desktop\projet l2\code projet\langage c\client\client\misajourliste.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591554528 source:c:\users\hp\desktop\projet l2\code projet\langage c\client\client\rechercheclient.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591593782 source:c:\users\hp\desktop\projet l2\code projet\langage c\client\client\servirclient.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1591597372 source:c:\users\hp\desktop\projet l2\code projet\langage c\client\client\supprimerclient.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1592823146 source:c:\users\hp\desktop\projet l2\code projet\langage c\client\client\transaction.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+
+1592823099 source:c:\users\hp\desktop\projet l2\code projet\langage c\client\client\trierparpriorite.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"liste.h"
+

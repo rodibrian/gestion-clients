@@ -1,0 +1,107 @@
+===================================================
+         MANUEL D’UTILISATION – Gestion des Clients
+===================================================
+
+1. INFORMATIONS GÉNÉRALES
+--------------------------
+Nom de l’application : Gestion des clients (banque/société)
+Version : v1.0
+Langage : C
+Auteur : Rodi Brian
+Ce programme permet de gérer une liste chaînée de clients
+en offrant différentes opérations (ajout, recherche, mise à jour,
+statistiques et gestion des transactions).
+
+---------------------------------------------------
+
+2. INSTALLATION
+----------------
+Prérequis :
+- Un compilateur C (GCC, Clang, MinGW…)
+- Un éditeur/IDE (Code::Blocks, Dev-C++, Visual Studio Code…)
+
+Étapes :
+1. Compiler tous les fichiers sources (ex: `gcc main.c liste.c -o gestionClients`).
+2. Lancer l’exécutable généré.
+3. Suivre le menu interactif affiché dans la console.
+
+---------------------------------------------------
+
+3. FONCTIONNALITÉS PRINCIPALES
+-------------------------------
+La structure de données est une liste chaînée (chaque client est un nœud).
+
+- **Ajout d’un client**
+  - Possibilité d’ajouter en début ou fin de liste.
+  - Génération automatique d’un identifiant (ID).
+  - Attribution d’un numéro client et d’une priorité.
+
+- **Affichage des clients**
+  - Liste complète.
+  - Liste des clients ordinaires.
+  - Liste des clients privilégiés.
+
+- **Recherche**
+  - Recherche d’un client par ID.
+  - Affichage du nom ou numéro client.
+
+- **Mise à jour / suppression**
+  - Modifier les informations d’un client.
+  - Supprimer un client de la liste.
+
+- **Transactions**
+  - Dépôt, retrait, virement.
+  - Prêts bancaires.
+  - Historique des transactions par client.
+
+- **Statistiques**
+  - Nombre de clients dans la liste.
+  - Nombre total d’enregistrements.
+  - Suivi des clients déjà servis.
+
+- **Gestion de la priorité**
+  - Tri des clients par priorité croissante ou décroissante.
+  - Service en fonction du type de client (ordinaire/privilégié).
+
+---------------------------------------------------
+
+4. UTILISATION
+---------------
+Au lancement du programme, un menu principal s’affiche :
+
+1. Ajouter un client
+2. Afficher la liste des clients
+3. Rechercher un client
+4. Servir un client (transactions)
+5. Statistiques
+6. Supprimer ou mettre à jour un client
+7. Quitter
+
+Navigation :
+- Entrer le numéro correspondant à l’action désirée.
+- Fournir les informations demandées (Nom, Prénoms, Type client…).
+- Le programme gère automatiquement les ID et priorités.
+
+---------------------------------------------------
+
+5. STRUCTURE DES DONNÉES
+--------------------------
+Chaque client contient :
+- Numéro client (int)
+- Priorité (int)
+- ID client (char[8])
+- Nom et prénoms (char[255])
+- Type de client (ordinaire / privilégié)
+
+---------------------------------------------------
+
+6. REMARQUES
+-------------
+- Les identifiants sont générés automatiquement selon le nombre d’enregistrements.
+- La priorité dépend du type de client et du temps d’arrivée.
+- Sauvegarde persistante non implémentée (la liste est perdue à la fermeture du programme).
+- Prévoir une base de données externe ou un fichier si l’on souhaite conserver les données.
+
+===================================================
+           FIN DU MANUEL UTILISATEUR
+===================================================
